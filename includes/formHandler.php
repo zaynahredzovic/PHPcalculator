@@ -1,6 +1,12 @@
 <?php
 
-    require_once  "Calculator.php";
+    set_include_path(__DIR__.'/../classes');
+    require_once "Number.php";
+    require_once "Calculator.php";
+    require_once "Addition.php";
+    require_once "Subtraction.php";
+    require_once "Multiplication.php";
+    require_once "Division.php";
 
 if ($_SERVER["REQUEST_METHOD"] == "POST"){
 
